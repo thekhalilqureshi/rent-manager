@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RentManager Pro</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+<body>
+    <header>
+        <div class="header-main">
+            <h1>RentManager <span id="mode-icon" onclick="ThemeModule.toggle()" style="cursor:pointer">🌓</span></h1>
+            <div class="stats">
+                <small>Monthly Collection</small>
+                <h2 id="total-paid">$0</h2>
+            </div>
+        </div>
+        <div class="search-bar">
+            <input type="text" id="searchInput" placeholder="🔍 Search tenant or location..." oninput="UIModule.handleSearch(this.value)">
+        </div>
+    </header>
+
+    <main id="app-container">
+        <div id="loader">Syncing with Google Sheets...</div>
+    </main>
+
+    <button class="fab" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">↑</button>
+
+    <script src="appV1.js"></script>
+</body>
+</html>
